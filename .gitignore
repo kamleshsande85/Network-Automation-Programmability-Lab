@@ -1,0 +1,16 @@
+# Credentials and environment settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+# Generated configurations and device backups
+backups/
+*_backup_*.txt
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
