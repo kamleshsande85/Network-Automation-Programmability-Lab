@@ -6,7 +6,7 @@
 [![Linux](https://img.shields.io/badge/Kali_Linux-Control_Node-172740.svg?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/)
 [![GNS3](https://img.shields.io/badge/GNS3-Network_Lab-4A90E2.svg?style=for-the-badge)](https://www.gns3.com/)
 
-> 🚀 A comprehensive, multi-module NetDevOps framework for automating enterprise Cisco IOS network infrastructure using Python, Ansible, REST APIs, and Infrastructure as Code principles.
+> 🚀 A hands-on, multi-module NetDevOps lab for exploring automation of Cisco IOS network infrastructure using Python, Ansible, REST APIs, and Infrastructure as Code principles.
 
 ---
 
