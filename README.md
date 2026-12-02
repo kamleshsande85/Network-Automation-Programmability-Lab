@@ -85,20 +85,23 @@ requests
 git clone https://github.com/kamleshsande85/Network-Automation-Programmability-Lab.git
 cd Network-Automation-Programmability-Lab
 
-# Create Python virtual environment
-python3 -m venv env
-source env/bin/activate
+# Create an isolated Python environment
+python3 -m venv .venv
+source .venv/bin/activate
 
-# Install dependencies (if you add a requirements.txt)
-# pip install -r requirements.txt
+# Install the documented Python dependencies
+python -m pip install -r requirements.txt
 ```
 
-Update credentials in scripts (or use environment variables):
+Configure lab-only credentials without committing them to Git:
 
 ```bash
-export ROUTER_USER=admin
-export ROUTER_PASS=Cisco123!
+export NET_USERNAME='your-lab-username'
+read -rsp 'Lab device password: ' NET_PASSWORD; echo
+export NET_PASSWORD
 ```
+
+Review device IP addresses and commands before running any changes. Device backups are written to the Git-ignored `backups/` directory and must not be published unredacted. See [SECURITY.md](SECURITY.md) for credential handling and safe-use guidance.
 
 Run example scripts from repository root:
 
